@@ -76,17 +76,12 @@ En 2022, je me suis reconverti dans le développement. **L'outil a changé, pas 
   <img src="https://img.shields.io/badge/Node.js-0E0E18?style=flat-square&logo=nodedotjs&logoColor=5B8DEF" alt="Node.js" />
   <img src="https://img.shields.io/badge/GraphQL-0E0E18?style=flat-square&logo=graphql&logoColor=8A6BF0" alt="GraphQL" />
   <img src="https://img.shields.io/badge/MongoDB-0E0E18?style=flat-square&logo=mongodb&logoColor=A561ED" alt="MongoDB" />
-  <img src="https://img.shields.io/badge/Azure_Functions-0E0E18?style=flat-square&logo=azurefunctions&logoColor=C468E0" alt="Azure Functions" />
+  <img src="https://img.shields.io/badge/Azure_Functions-0E0E18?style=flat-square&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PGcgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjQzQ2OEUwIiBzdHJva2Utd2lkdGg9IjIuMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNNyA1IDEuNSAxMiA3IDE5Ii8+PHBhdGggZD0iTTE3IDVsNS41IDdMMTcgMTkiLz48L2c+PHBhdGggZmlsbD0iI0M0NjhFMCIgZD0iTTEzLjYgMyA3LjggMTMuMmgzLjlMMTAuMiAyMWw2LTEwLjZoLTR6Ii8+PC9zdmc+" alt="Azure Functions" />
   <img src="https://img.shields.io/badge/MUI-0E0E18?style=flat-square&logo=mui&logoColor=DC6ED4" alt="MUI" />
   <img src="https://img.shields.io/badge/Next.js-0E0E18?style=flat-square&logo=nextdotjs&logoColor=F5979C" alt="Next.js" />
   <img src="https://img.shields.io/badge/Leaflet-0E0E18?style=flat-square&logo=leaflet&logoColor=FFC86E" alt="Leaflet" />
 </p>
 
-
-<p>
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=lerouzicjulien&show_icons=true&hide_border=true&bg_color=08080D&title_color=A561ED&icon_color=0AB0C2&text_color=C8BCF5&locale=fr" alt="Statistiques GitHub" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lerouzicjulien&layout=compact&hide_border=true&bg_color=08080D&title_color=A561ED&text_color=C8BCF5&locale=fr" alt="Langages principaux" />
-</p>
 
 <img src="./assets/divider.png" alt="" width="100%" />
 
