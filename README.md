@@ -42,7 +42,7 @@ npx rzk-development
 ```
 
 <p align="center">
-  <img src="./assets/cli-card.png" alt="Carte de visite CLI de Julien Le Rouzic affichée par npx rzk-development" width="360" />
+  <img src="./assets/cli-card.png" alt="Carte de visite CLI de Julien Le Rouzic affichée par npx rzk-development" width="560" />
 </p>
 
 Sans rien installer : logo, méthode, stack et liens, avec un menu pour ouvrir le site, m'écrire ou télécharger mon CV.
