@@ -73,11 +73,15 @@ En 2022, je me suis reconverti dans le développement. **L'outil a changé, pas 
 <p>
   <img src="https://img.shields.io/badge/React-0E0E18?style=flat-square&logo=react&logoColor=0AB0C2" alt="React" />
   <img src="https://img.shields.io/badge/TypeScript-0E0E18?style=flat-square&logo=typescript&logoColor=189CDE" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/Node.js-0E0E18?style=flat-square&logo=nodedotjs&logoColor=A561ED" alt="Node.js" />
-  <img src="https://img.shields.io/badge/JavaScript-0E0E18?style=flat-square&logo=javascript&logoColor=DC6ED4" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/Cloudflare-0E0E18?style=flat-square&logo=cloudflare&logoColor=FFC86E" alt="Cloudflare" />
-  <!-- Ajoutez vos autres outils sur ce modèle (nom du logo sur https://simpleicons.org) -->
+  <img src="https://img.shields.io/badge/Node.js-0E0E18?style=flat-square&logo=nodedotjs&logoColor=5B8DEF" alt="Node.js" />
+  <img src="https://img.shields.io/badge/GraphQL-0E0E18?style=flat-square&logo=graphql&logoColor=8A6BF0" alt="GraphQL" />
+  <img src="https://img.shields.io/badge/MongoDB-0E0E18?style=flat-square&logo=mongodb&logoColor=A561ED" alt="MongoDB" />
+  <img src="https://img.shields.io/badge/Azure_Functions-0E0E18?style=flat-square&logo=azurefunctions&logoColor=C468E0" alt="Azure Functions" />
+  <img src="https://img.shields.io/badge/MUI-0E0E18?style=flat-square&logo=mui&logoColor=DC6ED4" alt="MUI" />
+  <img src="https://img.shields.io/badge/Next.js-0E0E18?style=flat-square&logo=nextdotjs&logoColor=F5979C" alt="Next.js" />
+  <img src="https://img.shields.io/badge/Leaflet-0E0E18?style=flat-square&logo=leaflet&logoColor=FFC86E" alt="Leaflet" />
 </p>
+
 
 <p>
   <img height="160" src="https://github-readme-stats.vercel.app/api?username=lerouzicjulien&show_icons=true&hide_border=true&bg_color=08080D&title_color=A561ED&icon_color=0AB0C2&text_color=C8BCF5&locale=fr" alt="Statistiques GitHub" />
