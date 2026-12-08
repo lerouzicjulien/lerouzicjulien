@@ -33,6 +33,22 @@ const besoins = {
 
 <img src="./assets/divider.png" alt="" width="100%" />
 
+### `> npx rzk-development`
+
+Ma carte de visite, directement dans votre terminal :
+
+```bash
+npx rzk-development
+```
+
+<p align="center">
+  <img src="./assets/cli-card.png" alt="Carte de visite CLI de Julien Le Rouzic affichée par npx rzk-development" width="360" />
+</p>
+
+Sans rien installer : logo, méthode, stack et liens, avec un menu pour ouvrir le site, m'écrire ou télécharger mon CV.
+
+<img src="./assets/divider.png" alt="" width="100%" />
+
 ### `> process`
 
 <p align="center">
@@ -90,4 +106,4 @@ En 2022, je me suis reconverti dans le développement. **L'outil a changé, pas 
   <a href="mailto:contact@rzk-development.com">Écrivez-moi</a>, on en discute.
 </p>
 
-<p align="center"><code>➜ ~/rzk npm run dev</code></p>
+<p align="center"><code>➜ ~/rzk npx rzk-development</code></p>
