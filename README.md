@@ -46,6 +46,11 @@ npx rzk-development
 </p>
 
 Sans rien installer : logo, méthode, stack et liens, avec un menu pour ouvrir le site, m'écrire ou télécharger mon CV.
+Sur téléphone (iSH sur iPhone, Termux sur Android…), une version étroite sans menu :
+
+```bash
+npx rzk-development --mobile
+```
 
 <img src="./assets/divider.png" alt="" width="100%" />
 
